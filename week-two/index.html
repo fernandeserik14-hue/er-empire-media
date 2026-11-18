@@ -1039,7 +1039,7 @@ footer nav a:hover{color:var(--green); border-color:var(--green)}
       </details>
       <details>
         <summary>How do I get it after I pay?</summary>
-        <div class="a">Checkout runs on FastPayDirect. You'll get an email within a couple of minutes with your access. If it hasn't arrived in 15 minutes check spam, then email <a href="mailto:support@primeagelessfit.com">support@primeagelessfit.com</a> and I'll sort it out personally.</div>
+        <div class="a">Checkout runs on Hotmart. You'll get an email within a couple of minutes with your access. If it hasn't arrived in 15 minutes check spam, then email <a href="mailto:support@primeagelessfit.com">support@primeagelessfit.com</a> and I'll sort it out personally.</div>
       </details>
     </div>
   </div>
@@ -1055,7 +1055,8 @@ footer nav a:hover{color:var(--green); border-color:var(--green)}
       Everything above — the 7-day program and all four bonuses — for
       <span data-now>$47</span>, with fifteen days to change your mind.
     </p>
-      <a href="#" class="btn" data-checkout><span>ADD IT TO MY ORDER — <span data-now>$47</span></span></a>
+      <!-- HOTMART - Sales Funnel Widget (one-click upsell) -->
+      <div id="hotmart-sales-funnel" style="max-width:520px;margin:0 auto;scroll-margin-top:24px"></div>
     <p class="undercta">Secure checkout · One payment · <b>15-day money-back guarantee</b></p>
   </div>
 </section>
@@ -1120,7 +1121,6 @@ const CONFIG = {
   PRICE:        47,       // upsell price
   COMPARE_AT:   94,       // = the stack total in the offer section
   CURRENCY:     '$',
-  CHECKOUT_URL: 'https://link.fastpaydirect.com/payment-link/6ac336fb075ea22a20cdc458',
   OFFER_HOURS:  24,
   CONTENT_NAME: 'Week Two — Days 8 to 14',
   CONTENT_ID:   'w2-days8-14'
@@ -1139,8 +1139,13 @@ function track(event, params){
 
 /* Every CTA → FastPayDirect, and fires the event your ad account has
    never received. The old page fired PageView and nothing else. */
+/* Every CTA scrolls to the Hotmart one-click widget at the bottom. */
 document.querySelectorAll('[data-checkout]').forEach(a => {
-  a.href = CONFIG.CHECKOUT_URL; a.rel = 'noopener';
+  a.href = '#hotmart-sales-funnel';
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    document.getElementById('hotmart-sales-funnel').scrollIntoView({behavior:'smooth', block:'center'});
+  });
   a.addEventListener('click', () => track('InitiateCheckout', {
     value: CONFIG.PRICE, currency: 'USD',
     content_name: CONFIG.CONTENT_NAME,
@@ -1281,5 +1286,11 @@ window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments)
 gtag('js',new Date()); gtag('config','G-XXXXXXXXXX');
 </script>
 
+<!-- HOTMART - Sales Funnel Widget -->
+<script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+<script>
+checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')
+</script>
+<!-- HOTMART - Sales Funnel Widget -->
 </body>
 </html>
