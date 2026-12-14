@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply for 1-on-1 coaching with Erik | Prime Ageless Fit</title>
+<meta name="description" content="1-on-1 FaceTime coaching with Erik. He watches you train live, fixes your form and adjusts your plan every week. 5 founding spots.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FBF7F2">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/prime.css">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1898149967789043');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1898149967789043&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+  .hero{padding:28px 0 60px}
+  .hero-grid{display:grid;gap:30px;align-items:center}
+  @media(min-width:880px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:52px}}
+  .hero .frame{aspect-ratio:16/9}
+  .hero .frame img{width:100%;height:100%;object-fit:cover}
+  .spots{display:inline-flex;align-items:center;gap:8px;background:var(--sage-soft);color:var(--trust);font:600 15px/1.2 var(--sans);
+    padding:9px 14px;border-radius:999px;margin-bottom:22px}
+  .spots i{width:8px;height:8px;border-radius:50%;background:var(--trust);display:inline-block}
+
+  .how{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+  @media(min-width:760px){.how{grid-template-columns:1fr 1fr}}
+  .how li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .how h3{margin-bottom:.35em}
+  .how p{margin:0;color:var(--muted)}
+  .ico{width:44px;height:44px;border-radius:12px;background:var(--sage-soft);color:var(--trust);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .ico svg{width:22px;height:22px}
+
+  .fit h3{margin-bottom:14px}
+
+  .price-row{display:flex;align-items:baseline;justify-content:center;gap:6px;margin:8px 0 6px}
+  .per{font:600 18px/1 var(--sans);color:var(--muted)}
+  .process{counter-reset:p;list-style:none;padding:0;margin:20px 0 0;text-align:left}
+  .process li{counter-increment:p;position:relative;padding-left:44px;margin-bottom:14px}
+  .process li::before{content:counter(p);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;
+    background:var(--sage-soft);color:var(--trust);font:600 16px/30px var(--serif);text-align:center}
+
+  /* form */
+  .apply{max-width:640px;margin:0 auto}
+  .apply form{margin-top:8px}
+  .req{color:var(--cta);font-weight:700}
+  .opt{font-weight:400;color:var(--muted);font-size:15px}
+  .hint{font-size:15px;color:var(--muted);margin:-2px 0 6px}
+  textarea{min-height:140px;resize:vertical}
+  select{appearance:none;-webkit-appearance:none;
+    background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B6470' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 14px center/18px no-repeat;padding-right:44px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend{font-weight:600;margin:16px 0 8px;padding:0}
+  .choice{display:flex;align-items:flex-start;gap:12px;font-weight:400;margin:0 0 10px;padding:14px 16px;border:1px solid #D9CEC4;border-radius:12px;background:#fff;cursor:pointer}
+  .choice input{width:20px;height:20px;margin:2px 0 0;flex:0 0 20px;accent-color:var(--sage)}
+  .choice:has(input:checked){border-color:var(--sage);background:var(--sage-soft)}
+  .err{display:none;color:#A8380A;font-size:15px;font-weight:600;margin-top:6px}
+  .invalid .err{display:block}
+  .invalid input,.invalid select,.invalid textarea{border-color:#C2410C}
+  .invalid .choice{border-color:#C2410C}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .form-error{display:none;background:#FCEDE6;border:1px solid #F1C6B3;color:#7A2A08;border-radius:12px;padding:14px 16px;margin-top:20px;font-size:16px}
+  .form-error.show{display:block}
+  .submit-wrap{margin-top:26px}
+  .btn[disabled]{opacity:.7;cursor:wait;transform:none}
+  .success{display:none;text-align:center}
+  .success.show{display:block}
+  .success .badge{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:50%;background:var(--trust);color:#fff;margin-bottom:14px}
+  .success .badge svg{width:28px;height:28px}
+
+  .foot-logo{height:44px;width:auto;margin:0 auto 14px}
+</style>
+</head>
+<body>
+
+<div class="strip">1-on-1 coaching with Erik · 5 founding spots</div>
+
+<header class="top">
+  <a href="../" aria-label="Prime Ageless Fit home"><img src="../assets/img/logo.png" alt="Prime Ageless Fit" width="34" height="34"></a>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Apply for 1-on-1 coaching</span>
+          <h1>Train with Erik watching. Live, on FaceTime.</h1>
+          <p class="lede">The videos show you what to do. This is for the woman who wants someone to watch her do it, fix her form and change the plan as she gets stronger.</p>
+          <div class="spots"><i aria-hidden="true"></i>5 founding spots · <span data-coaching>$497</span>/month</div>
+          <div><a href="#apply" class="btn" data-hero-cta>Apply for a spot</a></div>
+          <p class="small muted" style="margin-top:12px">Takes about 3 minutes. Erik reads every application himself.</p>
+        </div>
+        <div class="frame">
+          <img src="../assets/img/frame-gg-a.jpg" alt="Erik coaching a Phase 2 strength session, with the exercise name and timer on screen" width="1100" height="619">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT YOU GET -->
+  <section class="pad band" aria-labelledby="get-h">
+    <div class="wrap">
+      <div class="center narrow" style="margin:0 auto 30px">
+        <span class="eyebrow">How it works</span>
+        <h2 id="get-h">You train. Erik is right there.</h2>
+      </div>
+      <ul class="how">
+        <li class="rev">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></div>
+          <h3>Live sessions on FaceTime</h3>
+          <p>Two sessions a week. You prop up your phone, Erik watches you train in real time and talks you through every set.</p>
+        </li>
+        <li class="rev">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <h3>Form fixed on the spot</h3>
+          <p>Knees, back, breathing, pace. He sees what a video can't, and corrects it while you move.</p>
+        </li>
+        <li class="rev">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 15l3-4 3 2 4-6"/></svg></div>
+          <h3>Your plan, adjusted every week</h3>
+          <p>Too easy? It gets harder. Rough week? It bends. The plan follows you, not the other way around.</p>
+        </li>
+        <li class="rev">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
+          <h3>Messages between sessions</h3>
+          <p>A question on a Tuesday night doesn't have to wait. Text Erik and get an answer.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOR / NOT FOR -->
+  <section class="pad fit" aria-labelledby="fit-h">
+    <div class="wrap">
+      <div class="center narrow" style="margin:0 auto 30px">
+        <span class="eyebrow">Honest fit check</span>
+        <h2 id="fit-h">Who this is for, and who it isn't</h2>
+      </div>
+      <div class="grid grid-2">
+        <div class="card rev">
+          <h3>It's for you if…</h3>
+          <ul class="checks">
+            <li>You want a steady plan for life after the shots.</li>
+            <li>You do better when someone is expecting you.</li>
+            <li>You can show up for two short sessions a week.</li>
+            <li>You want your form checked, not guessed.</li>
+            <li>You're ready to invest in it every month.</li>
+          </ul>
+        </div>
+        <div class="card rev">
+          <h3>It's not for you if…</h3>
+          <ul class="checks crosses">
+            <li>You're looking for medical advice or a diet. Erik is a coach, not a doctor.</li>
+            <li>Your doctor has told you not to exercise right now.</li>
+            <li>You want results without showing up.</li>
+            <li>The monthly price would stretch you thin. Start with the Circle instead.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE + PROCESS -->
+  <section class="pad band" aria-labelledby="price-h">
+    <div class="wrap">
+      <div class="offer center rev">
+        <span class="eyebrow">Founding price</span>
+        <h2 id="price-h" style="font-size:clamp(24px,4vw,32px)">For the first 5 women only</h2>
+        <div class="price-row"><span class="price" data-coaching>$497</span><span class="per">/ month</span></div>
+        <p class="muted small">The price goes up once the 5 founding spots are filled.</p>
+        <ol class="process">
+          <li><b>Apply below.</b> A few short questions.</li>
+          <li><b>Erik reads it himself.</b> If it looks like a fit, he'll reach out to set up a short call.</li>
+          <li><b>Talk it over.</b> No pressure. If it's right for you, you pick your start date.</li>
+        </ol>
+        <a href="#apply" class="btn btn--block" style="margin-top:10px">Apply for a spot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATION FORM -->
+  <section class="pad" id="apply" aria-labelledby="apply-h">
+    <div class="wrap">
+      <div class="apply">
+        <div id="form-box">
+          <div class="center">
+            <span class="eyebrow">Application</span>
+            <h2 id="apply-h">Tell Erik about you</h2>
+            <p class="muted">Required fields are marked <span class="req">*</span></p>
+          </div>
+
+          <!-- FormSubmit: the first submission sends a one-time activation email to the support address. Click it once, then submissions go through. -->
+          <form id="apply-form" novalidate>
+            <div class="hp" aria-hidden="true">
+              <label for="f-honey">Leave this empty</label>
+              <input id="f-honey" name="_honey" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field" data-field="name">
+              <label for="f-name">Your name <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+              <p class="err" id="e-name" role="alert">Please add your name.</p>
+            </div>
+
+            <div class="field" data-field="email">
+              <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+              <p class="err" id="e-email" role="alert">Please add a valid email, like name@example.com.</p>
+            </div>
+
+            <div class="field" data-field="phone">
+              <label for="f-phone">Phone <span class="opt">(optional)</span></label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+            </div>
+
+            <div class="field" data-field="age">
+              <label for="f-age">Your age range <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-age" name="age_range" required aria-describedby="e-age">
+                <option value="">Choose one</option>
+                <option>Under 35</option>
+                <option>35–44</option>
+                <option>45–54</option>
+                <option>55–64</option>
+                <option>65 or older</option>
+              </select>
+              <p class="err" id="e-age" role="alert">Please choose your age range.</p>
+            </div>
+
+            <div class="field" data-field="story">
+              <label for="f-story">What happened when you came off the shots, and what's your goal now? <span class="req" aria-hidden="true">*</span></label>
+              <p class="hint" id="h-story">A few honest sentences is perfect. If you were never on them, just tell Erik your goal.</p>
+              <textarea id="f-story" name="story_and_goal" required aria-describedby="h-story e-story"></textarea>
+              <p class="err" id="e-story" role="alert">Please tell Erik a little about where you are.</p>
+            </div>
+
+            <div class="field" data-field="days">
+              <label for="f-days">How many days a week can you train? <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-days" name="days_per_week" required aria-describedby="e-days">
+                <option value="">Choose one</option>
+                <option>1 day</option>
+                <option>2 days</option>
+                <option>3 days</option>
+                <option>4 days</option>
+                <option>5 or more days</option>
+              </select>
+              <p class="err" id="e-days" role="alert">Please choose how many days.</p>
+            </div>
+
+            <div class="field" data-field="budget">
+              <fieldset aria-describedby="e-budget">
+                <legend>Coaching is <span data-coaching>$497</span>/month. Are you ready to invest that now? <span class="req" aria-hidden="true">*</span></legend>
+                <label class="choice"><input type="radio" name="budget_ready" value="Yes, I'm ready" required> <span>Yes, I'm ready</span></label>
+                <label class="choice"><input type="radio" name="budget_ready" value="Not yet"> <span>Not yet</span></label>
+              </fieldset>
+              <p class="err" id="e-budget" role="alert">Please pick one.</p>
+            </div>
+
+            <div class="field" data-field="time">
+              <label for="f-time">Best time for a short call <span class="req" aria-hidden="true">*</span></label>
+              <p class="hint" id="h-time">Days, times and your time zone. For example: weekday mornings, Eastern.</p>
+              <input id="f-time" name="best_call_time" type="text" required aria-describedby="h-time e-time">
+              <p class="err" id="e-time" role="alert">Please tell Erik when to reach you.</p>
+            </div>
+
+            <div class="form-error" id="form-error" role="alert"></div>
+
+            <div class="submit-wrap">
+              <button type="submit" class="btn btn--block" id="submit-btn">Send my application</button>
+              <p class="under">Your answers go only to Erik. See our <a href="../privacy.html">privacy policy</a>.</p>
+            </div>
+          </form>
+        </div>
+
+        <div class="success" id="success" tabindex="-1" aria-live="polite">
+          <div class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div>
+          <h2>Got it. Thank you.</h2>
+          <p class="lede">Erik will read your application himself. If it looks like a fit, he'll reach out by email within a few days to set up a short call.</p>
+          <p class="muted" id="success-extra" hidden>Not ready for 1-on-1 yet? That's completely fine. <a href="../welcome/#circle">The Exit Plan Circle</a> gives you a live group workout with Erik every week for <span data-circle>$29</span>/month.</p>
+          <p class="muted small">Questions? <a data-support href="mailto:support@primeagelessfit.com">support@primeagelessfit.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="foot-logo" src="../assets/img/logo.png" alt="Prime Ageless Fit" width="44" height="44" loading="lazy">
+    <p>
+      <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a data-support href="mailto:support@primeagelessfit.com">support@primeagelessfit.com</a>
+    </p>
+    <p>© <span data-year>2026</span> Prime Ageless Fit</p>
+    <p class="disclaimer">Results vary from person to person and depend on consistency, food, sleep, health history and more. Coaching is fitness guidance, not medical advice. Talk to your doctor before starting any exercise program, especially after a change in medication. This site is not part of Facebook or Meta Platforms, Inc., and is not endorsed by Meta in any way.</p>
+  </div>
+</footer>
+
+<div class="sticky"><a href="#apply" class="btn">Apply for a spot</a></div>
+
+<script src="../assets/prime.js"></script>
+<script>
+(function(){
+  var P = window.PRIME || {};
+  var form = document.getElementById('apply-form');
+  var F = form.elements;
+  var btn = document.getElementById('submit-btn');
+  var errBox = document.getElementById('form-error');
+  // Hide the sticky "Apply" bar while the form itself is on screen
+  var sticky = document.querySelector('.sticky'), applyBox = document.getElementById('apply');
+  if (sticky && applyBox && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ sticky.style.visibility = es[0].isIntersecting ? 'hidden' : ''; }).observe(applyBox);
+  }
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  var rules = {
+    name:   function(){ return F['name'].value.trim().length > 1; },
+    email:  function(){ return EMAIL_RE.test(F['email'].value.trim()); },
+    age:    function(){ return !!F['age_range'].value; },
+    story:  function(){ return F['story_and_goal'].value.trim().length > 4; },
+    days:   function(){ return !!F['days_per_week'].value; },
+    budget: function(){ return !!form.querySelector('input[name="budget_ready"]:checked'); },
+    time:   function(){ return F['best_call_time'].value.trim().length > 1; }
+  };
+
+  function check(key){
+    var box = form.querySelector('[data-field="' + key + '"]');
+    var ok = rules[key]();
+    box.classList.toggle('invalid', !ok);
+    box.querySelectorAll('input:not([type=radio]),select,textarea').forEach(function(el){ el.setAttribute('aria-invalid', ok ? 'false' : 'true'); });
+    return ok;
+  }
+
+  // Re-check a field once she edits it after a failed attempt
+  Object.keys(rules).forEach(function(key){
+    var box = form.querySelector('[data-field="' + key + '"]');
+    box.addEventListener('change', function(){ if (box.classList.contains('invalid')) check(key); });
+    box.addEventListener('input', function(){ if (box.classList.contains('invalid')) check(key); });
+  });
+
+  function answers(){
+    return {
+      'Name': F['name'].value.trim(),
+      'Email': F['email'].value.trim(),
+      'Phone': F['phone'].value.trim() || '—',
+      'Age range': F['age_range'].value,
+      'Off the shots / goal': F['story_and_goal'].value.trim(),
+      'Days per week': F['days_per_week'].value,
+      'Ready for the monthly price': (form.querySelector('input[name="budget_ready"]:checked') || {}).value,
+      'Best time for a call': F['best_call_time'].value.trim()
+    };
+  }
+
+  function showSuccess(a){
+    document.getElementById('form-box').hidden = true;
+    var s = document.getElementById('success');
+    if (a['Ready for the monthly price'] === 'Not yet') document.getElementById('success-extra').hidden = false;
+    s.classList.add('show');
+    s.focus();
+    s.scrollIntoView({behavior: 'smooth', block: 'center'});
+  }
+
+  function mailtoFallback(a){
+    var body = Object.keys(a).map(function(k){ return k + ': ' + a[k]; }).join('\n\n');
+    var href = 'mailto:' + P.SUPPORT_EMAIL + '?subject=' + encodeURIComponent('Coaching application — ' + a['Name']) + '&body=' + encodeURIComponent(body);
+    errBox.innerHTML = 'Something went wrong sending your application. Your email app should open with your answers filled in, just press send. If it doesn\'t, email <a href="' + href + '">' + P.SUPPORT_EMAIL + '</a>.';
+    errBox.classList.add('show');
+    window.location.href = href;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    errBox.classList.remove('show');
+    if (F['_honey'].value) return; // bot
+
+    var firstBad = null;
+    Object.keys(rules).forEach(function(key){
+      if (!check(key) && !firstBad) firstBad = form.querySelector('[data-field="' + key + '"] input, [data-field="' + key + '"] select, [data-field="' + key + '"] textarea');
+    });
+    if (firstBad){ firstBad.focus(); return; }
+
+    var a = answers();
+    var payload = Object.assign({
+      _subject: 'New coaching application — ' + a['Name'],
+      _template: 'table',
+      _captcha: 'false',
+      _replyto: a['Email']
+    }, a);
+
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    fetch('https://formsubmit.co/ajax/' + P.SUPPORT_EMAIL, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify(payload)
+    })
+    .then(function(r){ return r.json().then(function(d){ return {ok: r.ok, d: d}; }); })
+    .then(function(res){
+      if (res.ok && res.d && String(res.d.success) === 'true'){
+        if (window.primeTrack) primeTrack('Lead', {content_name: 'Coaching application'});
+        showSuccess(a);
+      } else { throw new Error('not sent'); }
+    })
+    .catch(function(){
+      btn.disabled = false;
+      btn.textContent = 'Send my application';
+      mailtoFallback(a);
+    });
+  });
+})();
+</script>
+</body>
+</html>
